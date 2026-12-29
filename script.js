@@ -26,8 +26,8 @@ document.getElementById("save").addEventListener("click", () => {
     ar ? "N:السعيد;محمود;محمد;;" : "N:ALsaeed;Mahmod;Mohammed;;",
     ar ? "FN:محمود محمد السعيد" : "FN:Mahmod Mohammed ALsaeed",
     "TITLE:Full Stack Developer",
-    "TEL;TYPE=CELL:+963965124356",
-    "TEL;TYPE=CELL:+963912558104",
+    "TEL;TYPE=CELL:+963969097858",
+    "TEL;TYPE=CELL:+963969097858",
     "EMAIL:mahmodky0555@gmail.com",
     "URL:https://mahmod-portfolio.netlify.app/",
     "END:VCARD"
